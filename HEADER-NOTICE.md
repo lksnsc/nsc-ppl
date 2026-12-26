@@ -1,29 +1,26 @@
-# NSC-EPL v1.0 — Header notice template
+# Aviso de cabeçalho — NSC-PPL v2.0
 
-Identifier (SPDX-style): `NSC-EPL-1.0`
+Use em arquivos, documentação, tela Sobre, instaladores e painéis, adaptando o nome do produto.
 
-Use this notice at the top of source files licensed under the NSC
-Egalitarian Proprietary License v1.0. Adjust the comment syntax to the
-language of the file. Application to any codebase is at the licensor's
-discretion; this template by itself licenses nothing.
+```text
+Copyright (c) 2026 NSC DESENVOLVIMENTO — Lucas Nascimento (NSC).
+Todos os direitos reservados.
 
-```
-Copyright (c) 2026 NSC Studios — Lucas Nascimento (NSC)
+Este software é proprietário e licenciado sob a Licença Proprietária
+Protetiva NSC (NSC-PPL) v2.0. Uso permitido somente conforme licença
+e contrato aplicáveis. É proibido copiar, redistribuir, sublicenciar,
+vender, alugar, modificar, fazer engenharia reversa ou burlar limites,
+expiração, cobrança ou auditoria, salvo autorização escrita da NSC Desenvolvimento
+ou exigência de lei obrigatória.
 
-Licensed under the NSC Egalitarian Proprietary License v1.0 (NSC-EPL-1.0).
-You may use, copy, modify, distribute, and sell this software, and you have
-complete rights to maintain and repair it, under the terms of that license.
-The full license text accompanies this software or is available from
-NSC Studios. The software is provided "AS IS", without warranty of any kind,
-except that maintenance and reparability rights under the license are not
-reduced by that disclaimer.
-
-SPDX-License-Identifier: NSC-EPL-1.0
+LAB, LABAcademy, LAB Apps, LABControl, LABStore, NSC Studios e ELITEMOBILE.BR são marcas/identidades da NSC Desenvolvimento.
+Esta licença não concede direitos de marca nem acesso ao código-fonte.
 ```
 
-Short form, for files where the full notice does not fit:
+Versão curta:
 
-```
-Copyright (c) 2026 NSC Studios — Lucas Nascimento (NSC)
-SPDX-License-Identifier: NSC-EPL-1.0
+```text
+© 2026 NSC DESENVOLVIMENTO. Software proprietário sob NSC-PPL v2.0.
+Uso somente conforme licença/contrato. Sem cópia, redistribuição,
+sublicenciamento, venda, engenharia reversa ou acesso ao fonte.
 ```

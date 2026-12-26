@@ -1,157 +1,171 @@
-# Licença Proprietária Igualitária NSC (NSC-EPL) v1.0
+# Licença Proprietária Protetiva NSC (NSC-PPL) v2.0
 
-**Forjada pela NSC Studios — Lucas Nascimento (NSC), Taubaté, São Paulo, Brasil.**
-**Texto de licença criado em 2026-12-11. Aplicação a códigos a critério do licenciador.**
+**NSC Desenvolvimento (NSC Studios) — Lucas Nascimento (NSC), Taubaté, São Paulo, Brasil.**
 
-Esta é uma licença proprietária de propriedade da NSC Studios, forjada com
-suporte completo e explícito à manutenção e à reparabilidade do código.
-Todo licenciado recebe o mesmo nível de direitos. Não há tiers.
+**© 2026 NSC DESENVOLVIMENTO. Todos os direitos reservados.**
 
-Versão em inglês: `NSC-EGALITARIAN-PROPRIETARY-LICENSE-v1.0.md`. Em caso de
-divergência de interpretação, o texto em inglês governa internacionalmente e
-este texto em português é a versão oficial no Brasil.
+**Aplicação ao LABAcademy:** esta licença foi adotada pela NSC Desenvolvimento em 26 de dezembro de 2026 como licença proprietária aplicável ao LABAcademy, Academy Mobile, ao curso e seu conteúdo, às marcas e aos logotipos LAB, LABAcademy, LAB Apps, LABControl, LABStore, NSC Studios e ELITEMOBILE.BR, complementando os Termos de Uso do Ecossistema LAB. Direitos autorais da obra/curso/logotipos invocados com base na Lei nº 9.610/1998. Lucas Nascimento declara que a marca LAB foi criada em 21 de outubro de 2025, às 07:18h; criação declarada não equivale a registro no INPI.
+
+**Texto criado em 2026-12-14 para substituir, nos produtos em que for aplicada pelo Licenciante, a NSC-EPL v1.0.**
+
+Esta é uma licença proprietária. Ela não é uma licença de código aberto, não é uma licença permissiva e não entrega o produto, o código-fonte, a marca ou a operação comercial do Licenciante ao Licenciado.
+
+A versão em português é a versão oficial no Brasil. A versão em inglês, `LICENSE.md`, governa internacionalmente. Em caso de divergência, prevalece a interpretação que melhor proteger a propriedade, a marca e os direitos do Licenciante, sem reduzir direitos obrigatórios do consumidor previstos em lei.
+
+> Aviso: este texto é um modelo de trabalho. Antes de uso comercial, assinatura com parceiros ou publicação como licença oficial, recomenda-se revisão por advogado brasileiro.
 
 ---
 
 ## 1. Definições
 
-- **Licenciador** significa NSC Studios, detentora dos direitos autorais do
-  Software.
-- **Software** significa o código, a documentação e os arquivos associados
-  licenciados sob esta Licença, em forma de fonte ou binário.
-- **Licenciado** significa qualquer pessoa ou entidade que exerça direitos
-  sob esta Licença.
-- **Manutenção** significa manter o Software funcionando: atualizar, corrigir,
-  auditar, depurar, portar, adaptar a novo hardware ou ambiente e aplicar
-  correções de segurança.
-- **Reparo** significa diagnosticar e corrigir defeitos, restaurar a função
-  após falha, dano ou incompatibilidade e substituir ou retrabalhar partes do
-  Software para que ele volte a funcionar.
+- **Licenciante** significa NSC Desenvolvimento (NSC Studios), detentora dos direitos autorais, da marca, do nome comercial, da arquitetura, do código, da documentação e dos demais direitos sobre o Software.
+- **Software** significa qualquer produto, aplicativo, plataforma, painel, serviço, binário, código, documentação, interface, desenho, banco de dados estrutural, API, atualização ou arquivo associado licenciado sob esta Licença, incluindo o LABAcademy, Academy Mobile, o curso e seu conteúdo, LABControl, LABStore, LABStore Mobile, LABSuite (launcher), LABActivator e os sites LAB Apps e LABAcademy.
+- **Licenciado** significa a pessoa física ou jurídica autorizada por escrito pelo Licenciante a usar o Software, nos limites desta Licença e do contrato, proposta, ordem de serviço ou termo de parceria aplicável.
+- **Parceiro** significa o Licenciado que usa o Software para atender seus próprios clientes ou assinantes, sem adquirir propriedade, código-fonte ou direito de revenda do Software.
+- **Usuário Final** significa a pessoa que acessa o Software por meio do Licenciado ou Parceiro, dentro do plano, assinatura ou autorização concedida.
+- **Contrato** significa o instrumento comercial que define preço, prazo, escopo, usuários ativos, suporte, SLA, marca exibida, território, finalidade e demais condições. Em conflito entre esta Licença e o Contrato quanto a preço, prazo e escopo comercial, prevalece o Contrato; quanto à propriedade, proibições e proteção do Software, prevalece esta Licença, salvo autorização escrita expressa do Licenciante.
 
-## 2. Concessão de direitos autorais — nível igual para todos
+## 2. Propriedade
 
-Sujeito às condições da Seção 6, o Licenciador concede a todo Licenciado uma
-licença perpétua, mundial, livre de royalties e não exclusiva para usar,
-copiar, modificar, mesclar, publicar, distribuir, sublicenciar e vender
-cópias do Software, no todo ou em parte, para qualquer finalidade, inclusive
-comercial.
+O Software é e permanece propriedade exclusiva da NSC Desenvolvimento. Esta Licença concede apenas permissão limitada de uso. Nenhum título, propriedade, direito autoral, patente, marca, segredo comercial, código-fonte ou direito de exploração é transferido ao Licenciado, ao Parceiro ou ao Usuário Final.
 
-Esta concessão é **igualitária**: os mesmos direitos, no mesmo nível, são
-concedidos a todo Licenciado. O Licenciador não concede versões em tiers,
-discriminatórias ou restritas por campo de uso desta Licença para o mesmo
-Software.
+Todo feedback, sugestão, relatório de erro ou ideia enviada ao Licenciante poderá ser usada por ele para melhorar o Software, sem obrigação de pagamento, crédito ou licenciamento de volta, salvo acordo escrito em contrário.
 
-A propriedade não é transferida. O Software permanece obra proprietária da
-NSC Studios; esta Licença concede direitos de uso, não título.
+## 3. Concessão limitada de uso
 
-## 3. Concessão de patente
+Sujeito ao cumprimento integral desta Licença e do Contrato, o Licenciante concede ao Licenciado uma licença limitada, não exclusiva, intransferível, revogável, sem direito de sublicenciar, para usar o Software somente:
 
-O Licenciador concede a todo Licenciado uma licença de patente perpétua,
-mundial, livre de royalties e não exclusiva para fabricar, usar, vender,
-oferecer à venda, importar e de outra forma transferir o Software, cobrindo
-reivindicações de patente licenciáveis pelo Licenciador que sejam
-necessariamente infringidas pelo Software como licenciado. Se um Licenciado
-instituir litígio de patente alegando que o Software infringe uma patente, a
-licença de patente desse Licenciado sob esta Seção se encerra.
+1. na finalidade autorizada por escrito;
+2. no território, prazo, quantidade de usuários, dispositivos, telas, contas ou assinantes contratados;
+3. nos aplicativos, painéis e serviços fornecidos ou aprovados pelo Licenciante;
+4. enquanto estiver adimplente e em conformidade com esta Licença, o Contrato e a lei.
 
-## 4. Manutenção e reparabilidade — suporte completo
+Nenhum direito é concedido por implicação, costume, tolerância, acesso técnico, posse de binário, conhecimento de API ou pagamento isolado fora do escopo contratado.
 
-Manutenção e reparo são direitos de primeira classe sob esta Licença, não
-exceções toleradas.
+## 4. Proibições
 
-4.1 **Direito de manter e reparar.** Todo Licenciado pode manter e reparar o
-Software, diretamente ou por meio de reparadores independentes de sua escolha,
-sem anular esta Licença e sem precisar de permissão adicional do Licenciador.
+Salvo autorização prévia, expressa e escrita do Licenciante, o Licenciado, o Parceiro e seus empregados, prestadores, revendedores e Usuários Finais não podem:
 
-4.2 **Acesso para manutenção e reparo.** O Licenciador disponibilizará, para
-o Software licenciado sob esta Licença: o código-fonte correspondente ou uma
-oferta escrita dele; instruções de build suficientes para reconstruir o
-Software; documentação de manutenção e reparo; e as informações necessárias
-para diagnosticar defeitos e aplicar correções. Quando o Software for
-distribuído apenas em binário, a oferta de fonte e documentação permanecerá
-disponível por pelo menos três anos a partir da distribuição.
+1. copiar, reproduzir, distribuir, publicar, vender, alugar, emprestar, ceder, transferir, sublicenciar, disponibilizar ou revender o Software, no todo ou em parte, em fonte ou binário;
+2. acessar, extrair, reconstruir, descompilar, desmontar ou fazer engenharia reversa do Software, exceto na medida estritamente exigida por lei obrigatória e após aviso ao Licenciante, quando permitido;
+3. modificar, adaptar, traduzir, criar obra derivada, remover avisos, alterar marca, interface, fluxo de ativação, expiração, cobrança, limites ou mecanismos de controle;
+4. burlar, tentar burlar ou ajudar terceiros a burlar ativação, licença, expiração, renovação, limite de telas, limite de usuários, cobrança, auditoria, bloqueio, suspensão ou qualquer medida técnica de proteção;
+5. usar o Software para prestar serviço a terceiros fora do escopo contratado, montar produto concorrente, treinar modelo, extrair base, clonar interface ou reaproveitar arquitetura, telas, textos, ícones ou fluxos;
+6. compartilhar credenciais, chaves, tokens, contas administrativas, acessos de painel ou arquivos do Software com pessoas não autorizadas;
+7. remover, ocultar ou alterar avisos de direitos autorais, marca, licença, autoria ou origem;
+8. usar o Software para conteúdo, transmissão, catálogo ou assinatura sem direitos, autorização ou licença dos respectivos detentores;
+9. realizar testes de segurança, carga, invasão ou varredura sem autorização escrita, exceto uso normal da interface contratada;
+10. afirmar, sugerir ou permitir que terceiros acreditem que o Licenciado é dono do Software, da marca LAB/LABAcademy, da NSC Desenvolvimento/NSC Studios ou de qualquer produto do Licenciante.
 
-4.3 **Nenhuma medida anti-reparo.** Nem o Licenciador nem qualquer
-distribuidor pode aplicar medidas tecnológicas, termos contratuais ou travas
-técnicas cuja finalidade ou efeito seja impedir a manutenção ou o reparo
-permitidos por esta Licença. Mecanismos de segurança que protegem usuários e
-dados são permitidos apenas na medida em que não bloqueiem o dono, ou o
-reparador escolhido pelo dono, de manter e reparar o Software.
+## 5. Sem acesso ao código-fonte
 
-4.4 **Modificações de reparo.** Modificações feitas para manutenção ou reparo
-podem ser usadas, copiadas e compartilhadas para fins de manutenção e
-reparo, inclusive com outros donos e reparadores independentes, sob os termos
-desta Licença.
+O Licenciado não recebe código-fonte, repositório, chaves privadas, segredos, infraestrutura interna, documentação interna de desenvolvimento ou direito de compilar o Software, salvo contrato escrito específico de escrow, auditoria controlada ou entrega técnica separada.
 
-4.5 **Compromisso de suporte.** O Licenciador se compromete com suporte de
-manutenção na forma de documentação, acesso à fonte, informações de build e
-reparo e disponibilidade das correções que produzir. Este compromisso é com
-informação e reparabilidade, para que o Software sempre possa ser mantido —
-pelo Licenciador, pelo dono ou por um reparador independente. Ele não cria,
-por si só, obrigação de mão de obra gratuita ilimitada nem de suporte a
-modificações que o Licenciador não fez.
+A posse de aplicativo, executável, APK, instalador, acesso a painel ou documentação de uso não gera direito ao fonte.
 
-4.6 **Sobrevivência dos direitos de reparo.** Os direitos sob esta Seção para
-uma cópia obtida licitamente sobrevivem ao encerramento de outros direitos
-sob a Seção 8, exceto quando o encerramento resultar de infração do próprio
-Licenciado aos direitos do Licenciador nessa mesma cópia.
+## 6. Manutenção, reparo e continuidade do usuário
 
-## 5. Sem copyleft, sem royalty
+Manutenção, correção, atualização, adaptação, portabilidade e reparo do Software são realizados pelo Licenciante ou por pessoa expressamente autorizada por ele.
 
-Esta Licença não impõe obrigação de copyleft, nenhum royalty e nenhuma
-obrigação de oferecer o código-fonte de obras separadas do próprio
-Licenciado. As únicas obrigações de fonte e documentação são os compromissos
-do próprio Licenciador na Seção 4.2, para o Software que ele licencia sob
-esta Licença.
+Esta Licença não entrega fonte para reparo por terceiros. Em compensação, o Licenciante deve, dentro do Contrato e do suporte contratado:
 
-## 6. Condições
+1. manter meios razoáveis para o Licenciado acessar o serviço contratado durante a vigência;
+2. corrigir defeitos relevantes do Software conforme SLA, quando houver;
+3. não apagar, sem base contratual ou legal, dados do Licenciado ou de Usuários Finais sob sua guarda;
+4. permitir exportação razoável dos dados comerciais do Parceiro, como assinantes, vencimentos e relatórios, nos formatos disponíveis, ressalvados segredos, credenciais, dados de terceiros e obrigações legais;
+5. comunicar manutenções programadas relevantes quando o Contrato assim exigir.
 
-As concessões das Seções 2 a 4 estão sujeitas às seguintes condições:
+O direito do Usuário Final é usar o acesso contratado, preservar seus dados pessoais conforme a lei e receber suporte pelo canal contratado. Isso não inclui fonte, modificação do app, remoção de limites ou continuidade gratuita após expiração.
 
-6.1 O aviso de direitos autorais da NSC Studios e este aviso de licença serão
-incluídos em todas as cópias ou porções substanciais do Software, no próprio
-Software ou em documentação associada.
+## 7. Parceiros comerciais e educacionais
 
-6.2 O nome NSC Studios, o nome do Licenciador e os nomes de contribuidores
-não podem ser usados para endossar ou promover produtos derivados do Software
-sem permissão prévia por escrito. Esta Licença não concede direitos de marca.
+Quando o Software ou o curso for usado por parceiro comercial, educacional ou de distribuição autorizado:
 
-## 7. Isenção de garantia e responsabilidade
+1. o Parceiro mantém seus clientes/alunos, seus preços autorizados e sua relação comercial, salvo contrato diverso;
+2. o Licenciante fornece a plataforma, aplicativos, painel, ativação, controle de vencimento e atualizações nos limites contratados;
+3. o Parceiro é responsável por direitos de conteúdo, autorizações de uso, contratos com detentores, tributos, cobrança ao assinante, atendimento de primeiro nível e cumprimento da lei;
+4. venda, renovação, expiração, suspensão e reativação de acessos/licenças devem respeitar os limites técnicos e comerciais do painel;
+5. o Parceiro não pode vender, revender, sublicenciar ou transferir o Software, o painel, a marca ou o acesso administrativo;
+6. revendedores, afiliados ou subparceiros só podem existir se autorizados por escrito e continuam sujeitos a esta Licença;
+7. o Licenciante pode auditar usuários ativos, dispositivos, telas, vencimentos e uso para cobrança e conformidade, com acesso apenas aos dados necessários;
+8. inadimplência, abuso, pirataria, burla de limites ou uso fora do escopo autorizam suspensão do tenant, painel, ativação ou serviço, conforme a Seção 12.
 
-O SOFTWARE É FORNECIDO "COMO ESTÁ", SEM GARANTIA DE QUALQUER TIPO, EXPRESSA
-OU IMPLÍCITA, INCLUINDO GARANTIAS DE COMERCIALIZAÇÃO, ADEQUAÇÃO A UMA
-FINALIDADE ESPECÍFICA E NÃO INFRAÇÃO. EM NENHUMA HIPÓTESE O LICENCIADOR SERÁ
-RESPONSÁVEL POR QUALQUER REIVINDICAÇÃO, DANO OU OUTRA RESPONSABILIDADE
-DECORRENTE DO SOFTWARE OU DE SEU USO, EXCETO ONDE TAL LIMITAÇÃO NÃO SEJA
-PERMITIDA PELA LEI APLICÁVEL.
+## 8. Marca e identidade visual
 
-A isenção desta Seção não reduz os direitos e compromissos de manutenção e
-reparabilidade da Seção 4.
+LAB, LABAcademy, LAB Apps, LABControl, LABStore, NSC, NSC Studios, ELITEMOBILE.BR, logotipos, nomes, ícones, identidade visual, telas, desenhos e elementos distintivos pertencem ao Licenciante ou a seus licenciadores. Esta Licença não concede direitos de marca.
 
-## 8. Encerramento
+Uso white-label, marca do Parceiro, “powered by”, co-branding ou exibição de nome do Licenciante só é permitido conforme autorização escrita e guia de marca aplicável. Encerrado o Contrato, o Parceiro deve cessar o uso da marca e remover materiais que sugiram vínculo atual, salvo referência histórica verdadeira e não promocional permitida por lei.
 
-Se um Licenciado descumprir esta Licença, o Licenciador pode encerrar os
-direitos desse Licenciado mediante aviso por escrito, salvo se o
-descumprimento for curado em até trinta dias do aviso. O encerramento não
-afeta os direitos de outros Licenciados, nem a regra de sobrevivência da
-Seção 4.6.
+## 9. Confidencialidade e segurança
 
-## 9. Disposições gerais
+Informações não públicas recebidas do Licenciante, incluindo preços especiais, roadmap, arquitetura, APIs não públicas, chaves, relatórios, vulnerabilidades, dados de outros clientes e condições comerciais, são confidenciais.
 
-9.1 Esta Licença é regida pelas leis do Brasil, sem considerar regras de
-conflito de leis, exceto onde lei obrigatória de consumidor ou de reparo da
-jurisdição do Licenciado conceda direitos maiores, hipótese em que esses
-direitos maiores prevalecem.
+O Licenciado deve proteger credenciais, limitar acesso interno, avisar incidentes relevantes sem demora indevida e não divulgar informações confidenciais, exceto a pessoas que precisem conhecê-las para executar o Contrato e estejam obrigadas a sigilo equivalente.
 
-9.2 Se qualquer disposição desta Licença for considerada inexequível, as
-demais disposições permanecem em pleno vigor.
+## 10. Dados pessoais e LGPD
 
-9.3 Esta Licença é o acordo integral entre Licenciador e Licenciado para o
-Software que ela cobre. O Licenciador pode publicar versões posteriores desta
-Licença; um Licenciado pode usar o Software sob a versão recebida ou qualquer
-versão posterior, a seu critério.
+Cada parte responde pelos dados pessoais que coleta e trata em sua operação. O Parceiro é responsável pela base legal, transparência, consentimentos quando exigidos, direitos dos titulares e atendimento aos seus assinantes, salvo contrato de tratamento de dados em contrário.
+
+O Licenciante tratará dados apenas para operar, proteger, cobrar, auditar, suportar e melhorar o Software, conforme Contrato, política de privacidade e Lei Geral de Proteção de Dados Pessoais. Nenhuma parte deve inserir no Software dados pessoais excessivos, credenciais de terceiros ou conteúdo ilícito.
+
+## 11. Cobrança, auditoria e limites
+
+Quando houver cobrança por usuário ativo, assinatura, dispositivo, tela, tenant, implantação, suporte ou mínimo mensal, o Licenciado deve manter registros verdadeiros e permitir auditoria razoável.
+
+Diferenças apuradas podem ser cobradas retroativamente dentro do prazo legal e contratual, com encargos previstos no Contrato. Burla de contagem, compartilhamento indevido, criação de contas falsas, ocultação de usuários ou manipulação de vencimento é infração grave.
+
+## 12. Suspensão e encerramento
+
+O Licenciante pode suspender ou encerrar a licença, o tenant, o painel, ativações ou o serviço, total ou parcialmente, se:
+
+1. houver inadimplência;
+2. o Licenciado violar esta Licença ou o Contrato;
+3. houver risco relevante de segurança, fraude, pirataria, abuso, dano a terceiros ou descumprimento legal;
+4. o Licenciado burlar expiração, limites, cobrança ou auditoria;
+5. o Contrato terminar, expirar ou for rescindido.
+
+Quando a infração for sanável e não houver risco imediato, o Licenciante poderá conceder prazo de cura conforme Contrato. Infrações graves, como cópia, redistribuição, sublicenciamento, venda do Software, burla de cobrança ou uso de conteúdo sem direitos, podem gerar encerramento imediato.
+
+Encerrado o direito de uso, o Licenciado deve parar de usar o Software, desativar acessos, remover cópias sob seu controle quando solicitado, cessar uso de marca e pagar valores devidos. Cláusulas de propriedade, proibições, confidencialidade, dados, cobrança, responsabilidade, marca e lei aplicável sobrevivem ao término.
+
+## 13. Garantia limitada
+
+O Software é fornecido conforme Contrato e documentação aplicável. Salvo garantia expressa escrita ou lei obrigatória, não há garantia de que o Software será ininterrupto, livre de erros, compatível com todo aparelho, fonte, rede, codec, catálogo ou serviço de terceiro.
+
+O Licenciante não garante conteúdo, disponibilidade, qualidade, legalidade ou continuidade de fontes, canais, filmes, séries, EPG, servidores ou assinaturas fornecidos pelo Parceiro ou por terceiros.
+
+## 14. Responsabilidade
+
+Na máxima medida permitida por lei, o Licenciante não responde por lucros cessantes, perda de receita, perda de assinantes, dano indireto, dano reputacional ou custos de substituição decorrentes de uso fora do escopo, conteúdo do Parceiro, fonte de terceiro, rede, aparelho incompatível, inadimplência ou suspensão autorizada.
+
+Nada nesta Licença exclui responsabilidade que não possa ser excluída por lei, nem direitos obrigatórios do consumidor. Limites monetários, SLA, créditos e multas, quando existirem, devem constar do Contrato.
+
+## 15. Indenização pelo Licenciado
+
+O Licenciado indenizará o Licenciante por reclamações, perdas, multas, custos e honorários decorrentes de: conteúdo sem direitos; uso ilícito; violação desta Licença; burla de limites ou cobrança; dados inseridos pelo Licenciado; promessas feitas por ele a assinantes; e descumprimento de lei, tributos ou contratos com terceiros.
+
+## 16. Atualizações e versões
+
+Atualizações, correções, novos módulos, novas plataformas e recursos podem depender de plano, Contrato, compatibilidade e aceite de termos adicionais. O Licenciante pode descontinuar versões antigas, APIs ou integrações com aviso razoável, ressalvados compromissos contratuais e direitos obrigatórios.
+
+Esta Licença se aplica à versão do Software fornecida sob ela. Versões futuras da licença não reduzem, por si só, direitos já contratados e pagos durante sua vigência, salvo exigência legal, segurança ou acordo escrito.
+
+## 17. Cessão
+
+O Licenciado não pode ceder, transferir ou delegar esta Licença ou o Contrato, total ou parcialmente, sem autorização escrita do Licenciante. O Licenciante pode ceder seus direitos a empresa do mesmo grupo, sucessor, comprador do produto ou operador da plataforma, mantidas as obrigações contratadas.
+
+## 18. Lei aplicável e foro
+
+Esta Licença é regida pelas leis da República Federativa do Brasil. O foro competente será o definido no Contrato; se nenhum foro for definido, o foro do domicílio do Licenciante, salvo regra obrigatória de competência ou direito do consumidor aplicável.
+
+## 19. Disposições gerais
+
+Se qualquer disposição for considerada inválida, as demais permanecem em vigor e a disposição inválida será interpretada da forma válida mais próxima da proteção pretendida.
+
+A tolerância do Licenciante não é renúncia. Renúncia só vale por escrito e para o caso específico.
+
+Esta Licença, junto do Contrato aplicável, forma o acordo sobre uso e proteção do Software. Alterações exigem instrumento escrito ou aceite eletrônico válido.
 
 ---
 
-Copyright (c) 2026 NSC Studios — Lucas Nascimento (NSC). Todos os direitos
-reservados, exceto conforme concedido acima.
+Copyright (c) 2026 NSC DESENVOLVIMENTO — Lucas Nascimento (NSC). Todos os direitos reservados.
